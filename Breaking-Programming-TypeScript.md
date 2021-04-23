@@ -1,6 +1,6 @@
 # Programming TypeScript: Making your applications scale
 
-## 6장
+## 6장 고급 타입
 
 ### 6.1.4 타입 넓히기 (Type Widening)
 
